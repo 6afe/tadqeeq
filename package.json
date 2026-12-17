@@ -1,0 +1,56 @@
+{
+  "name": "tadqeeq",
+  "version": "1.0.0",
+  "description": "Arabic localization QA for games and apps: six-form plural completeness, bidi/placeholder safety, expansion and UI-fit estimation, pseudo-localization, glyph-coverage checks. Zero dependencies, ESM+CJS, CLI.",
+  "license": "MIT",
+  "author": "Mohammed Alshehri (6afe)",
+  "homepage": "https://github.com/6afe/tadqeeq#readme",
+  "bugs": {
+    "url": "https://github.com/6afe/tadqeeq/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/6afe/tadqeeq.git"
+  },
+  "keywords": [
+    "arabic",
+    "localization",
+    "i18n",
+    "l10n",
+    "qa",
+    "rtl",
+    "bidi",
+    "plural",
+    "pseudo-localization",
+    "game-localization"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "bin": {
+    "tadqeeq": "./bin/tadqeeq.js"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    }
+  },
+  "files": [
+    "src",
+    "bin",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
